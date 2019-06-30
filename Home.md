@@ -7,3 +7,4 @@ A simple, data-driven module for creating a usage guide.
 * [Banner](https://github.com/75lb/command-line-usage/wiki/How-to-add-a-banner-to-your-usage-guide)
 * [Examples section](https://github.com/75lb/command-line-usage/wiki/How-to-add-an-examples-section-to-your-usage-guide)
 * [tableOptions](https://github.com/75lb/command-line-usage/wiki/How-to-use-advanced-optionList-table-formatting)
+* [Description section](https://github.com/75lb/command-line-usage/wiki/How-to-add-a-description-section-to-your-usage-guide)
