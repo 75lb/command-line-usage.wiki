@@ -5,3 +5,4 @@ A simple, data-driven module for creating a usage guide.
 * [Typical](https://github.com/75lb/command-line-usage/wiki/How-to-create-a-typical-usage-guide)
 * [Groups](https://github.com/75lb/command-line-usage/wiki/How-to-break-the-option-list-up-into-groups)
 * [Banner](https://github.com/75lb/command-line-usage/wiki/How-to-add-a-banner-to-your-usage-guide)
+* [Examples section](https://github.com/75lb/command-line-usage/wiki/How-to-add-an-examples-section-to-your-usage-guide)
