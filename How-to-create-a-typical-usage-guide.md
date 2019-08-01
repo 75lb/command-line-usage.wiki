@@ -3,9 +3,9 @@ A fairly typical usage guide with three sections - description, option list and 
 ## Code
 
 ```js
-const getUsage = require('command-line-usage')
+const commandLineUsage = require('command-line-usage')
 
-const usage = getUsage([
+const usage = commandLineUsage([
   {
     header: 'A typical app',
     content: 'Generates something {italic very} important. This is a rather long, but ultimately inconsequential description intended solely to demonstrate description appearance. '
